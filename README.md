@@ -1,3 +1,5 @@
+
+
 # Continuously Informed Heuristic A* - Optimal path retrieval inside an unknown environment #
 
 > Kapoutsis, A.C., Malliou, C.M., Chatzichristofis, S.A. and Kosmatopoulos, E.B., 2017, October. Continuously informed heuristic A∗-optimal path retrieval inside an unknown environment. In 2017 IEEE International Symposium on Safety, Security and Rescue Robotics (SSRR) (pp. 216-222). IEEE.
@@ -27,7 +29,7 @@ In principle, the optimal path can be guaranteed by a searching agent that adopt
 ## Cite as: 
 
 ```
-@article{kapoutsis2017Continuously,
+@inproceedings{kapoutsis2017Continuously,
 title={Continuously Informed Heuristic A* – Optimal Path Retrieval Inside an Unknown Environment},
 author={Kapoutsis, A Ch and Malliou, C M and Chatzichristofis, S A and Kosmatopoulos, E B},
 booktitle={2017 IEEE International Symposium on Safety, Security and Rescue Robotics (SSRR)},
